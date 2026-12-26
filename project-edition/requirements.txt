@@ -1,0 +1,7 @@
+# CPython 3.14
+numpy==2.5.5
+torch==2.15.0
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+scipy==1.18.1
