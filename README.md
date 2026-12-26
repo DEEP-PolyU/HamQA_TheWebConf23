@@ -1,6 +1,10 @@
 # HamQA_TheWebConf23
 Hierarchy-Aware Multi-Hop Question Answering over Knowledge Graphs, TheWebConf23(WWW23), Austin TX USA
 
+**PolyU X AI Lab project edition (Python 3.14)** · [Source and setup](./project-edition/) · [Download HamQA.zip](https://github.com/DEEP-PolyU/HamQA_TheWebConf23/releases/download/project-v1/HamQA.zip) · [Data guide](https://www4.comp.polyu.edu.hk/~xiaohuang/knowledge-graph-datasets.html#hamqa) · [Project tutorial](https://www4.comp.polyu.edu.hk/~xiaohuang/knowledge-graph-learning.html#method-hamqa)
+
+The original implementation remains at the repository root. The separately maintained project edition includes an offline example. Its README describes differences from the original paper.
+
 ## Framework
 <img src="/images/HamQA_running.jpg" alt="HamQA_running" width="300"/><br>
 <img src="/images/HamQA.jpg" alt="HamQA" width="600"/>
